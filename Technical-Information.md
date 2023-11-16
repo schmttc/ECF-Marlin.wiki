@@ -1,0 +1,30 @@
+
+# Feature Matrix
+
+| Feature // Model | K7 | X1 | K9 | Code Reference | 
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Single Status LED  | Y |  |  | blinkLED(); |
+| 3 Position filament switch | Y |   |  | loadButton(); |
+| Print/Pause/Stop/Raise Carriage Single Button | Y |   |  | printButton(); |
+| Home Button | Y |   |  | uses macros, but could/should include in code |
+| Heated Bed | Optional |  |  | Standard |
+| **Mainboard**  |  | |  | |
+| ET4000+ (STM32F1)  | Optional |  |  | |
+| ET-4000 V2 (ATmega 1284)  | Optional |  |  | |
+| CF-M12 (Nation N326455 Rel 7)  | Optional |  |  | |
+
+
+# Backlash
+Backlash shows up as smaller circles getting squared and infill lines not joining the walls, which causes a general lack of dimensional accuracy.
+
+EasyThreeD printers use small geared stepper motors of a similar variety to 24BYJ28. These have larger step angles (5-11 degrees) with a reduction gear train to provide an effective higher step count. The downside of using a set of spur gears is that it introduces backlash, or a dead spot when the motor changes direction. This then shows up in prints as consistently distorted shapes.
+
+Backlash correction is a feature of Marlin 2, and as such is supported by this firmware, and is a must have configuration.
+
+**Measuring backlash**
+
+Use the backlash tower https://www.thingiverse.com/thing:2371069
+
+**Correcting backlash**
+
+Use the M425 command https://marlinfw.org/docs/gcode/M425.html
