@@ -7,9 +7,9 @@
 | 3 Position filament switch | Y |   |  | loadButton(); |
 | Print/Pause/Stop/Raise Carriage Single Button | Y |   |  | printButton(); |
 | Home Button | Y |   |  | uses macros, but could/should include in code |
-| Heated Bed | Optional |  |  | Standard |
+| Heated Bed | Optional |  |  | Standard Marlin Functionality |
 | **Mainboard**  |  | |  | |
-| ET4000+ (STM32F1)  | Optional |  |  | |
+| ET4000+ (STM32F1)  | Optional |  | Optional  | "MKS Robin Lite" compatible |
 | ET-4000 V2 (ATmega 1284)  | Optional |  |  | |
 | CF-M12 (Nation N326455 Rel 7)  | Optional |  |  | |
 
