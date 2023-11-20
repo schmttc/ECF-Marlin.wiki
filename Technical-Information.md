@@ -27,4 +27,6 @@ Use the backlash tower https://www.thingiverse.com/thing:2371069
 
 **Correcting backlash**
 
+Marlin 2, which this firmware is based on, has backlash compensation as a standard feature.
+
 Use the M425 command https://marlinfw.org/docs/gcode/M425.html
