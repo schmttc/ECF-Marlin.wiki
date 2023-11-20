@@ -5,6 +5,17 @@ Unique branches with the “ecf-” prefix are used to host our code and keep it
 
 We follow the branch naming pattern ecf-[model]-[mainboard]
 
+# Modified Files
+These files impact our printers:
+## Marlin
+* src\feature\easythreed_ui.cpp - Button behavior main code
+* src\feature\easythreed_ui.h - Button behavior C header file
+* src\pins\stm32f1\pins_MKS_ROBIN_LITE.h - Added pin definitions for EXP1 port reassigned from LCD to Buttons, ET4000+ mainboard
+* src\MarlinCore.cpp - Triggers for UI code
+## Configurations
+### config/examples/EasyThreeD/ET4000PLUS/
+* Configured for EasyThreeD K7
+
 # Feature Code Reference
 
 | Feature |  Code Reference | 
@@ -20,15 +31,7 @@ We follow the branch naming pattern ecf-[model]-[mainboard]
 | ET-4000 V2 (ATmega 1284)   | |
 | CF-M12 (Nation N326455 Rel 7)  | |
 
-# Modified Files
-The files below are included in Marlin mainline from 2.0.9.3
-* src\feature\easythreed_ui.cpp - Button behavior main code
-* src\feature\easythreed_ui.h - Button behavior C header file
-* src\pins\stm32f1\pins_MKS_ROBIN_LITE.h - Added pin definitions for EXP1 port reassigned from LCD to Buttons, ET4000+ mainboard
-* src\MarlinCore.cpp - Triggers for UI code
-## Configurations
-### config/examples/EasyThreeD/ET4000PLUS/
-* Configured for EasyThreeD K7
+
 
 
 
