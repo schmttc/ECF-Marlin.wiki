@@ -5,6 +5,21 @@ Unique branches with the “ecf-” prefix are used to host our code and keep it
 
 We follow the branch naming pattern ecf-[model]-[mainboard]
 
+# Feature Code Reference
+
+| Feature |  Code Reference | 
+| ------------- | ------------- |
+| Single Button Interface (Print/Pause/Stop Print/Raise Carriage)  | printButton(); |
+| Single Button Status LED  | blinkLED(); |
+| 3 Position Filament Feed switch | loadButton(); |
+| Home Button | Uses Marlin button macros |
+| 4 Button Leveling  | Not yet supported |
+| Heated Bed | Standard Marlin Functionality |
+| **Mainboard**   |
+| ET4000+ (STM32F1) | "MKS Robin Lite" compatible |
+| ET-4000 V2 (ATmega 1284)   | |
+| CF-M12 (Nation N326455 Rel 7)  | |
+
 # Modified Files
 The files below are included in Marlin mainline from 2.0.9.3
 * src\feature\easythreed_ui.cpp - Button behavior main code
@@ -14,3 +29,6 @@ The files below are included in Marlin mainline from 2.0.9.3
 ## Configurations
 ### config/examples/EasyThreeD/ET4000PLUS/
 * Configured for EasyThreeD K7
+
+
+
