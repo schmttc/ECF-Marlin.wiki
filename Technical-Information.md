@@ -3,10 +3,11 @@
 
 | Feature // Model | K7 | X1 | K9 | Code Reference | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Single Status LED  | Y |  |  | blinkLED(); |
-| 3 Position filament switch | Y |   |  | loadButton(); |
-| Print/Pause/Stop/Raise Carriage Single Button | Y |   |  | printButton(); |
-| Home Button | Y |   |  | uses macros, but could/should include in code |
+| Single Button Interface (Print/Pause/Stop Print/Raise Carriage)  | Y |   |  | printButton(); |
+| Single Button Status LED  | Y |  |  | blinkLED(); |
+| 3 Position Filament Feed switch | Y |   |  | loadButton(); |
+| Home Button | Y |   |  | Uses Marlin button macros |
+| 4 Button Leveling | N |   | Y | Not yet supported |
 | Heated Bed | Optional |  |  | Standard Marlin Functionality |
 | **Mainboard**  |  | |  | |
 | ET4000+ (STM32F1)  | Optional |  | Optional  | "MKS Robin Lite" compatible |
