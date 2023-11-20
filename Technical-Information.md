@@ -14,6 +14,13 @@
 | ET-4000 V2 (ATmega 1284)  | Optional |  |  | |
 | CF-M12 (Nation N326455 Rel 7)  | Optional |  |  | |
 
+# Default Speeds
+The default maximum speeds in our configuration files are the same as provided by the vendor. These are a safe maximum speed that should not let issues like layer shift occur.
+<br> You can override the default maximums by using the relevant codes in your slicer start g-code.
+
+* Speed: 40mm/s - Override https://marlinfw.org/docs/gcode/M203.html
+* Acceleration: 300mm/s2 - Override https://marlinfw.org/docs/gcode/M201.html
+
 
 # Backlash
 Backlash shows up as smaller circles getting squared and infill lines not joining the walls, which causes a general lack of dimensional accuracy.
