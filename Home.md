@@ -5,7 +5,7 @@ This site has come out of my work porting the firmware for the K7 to Marlin. Eas
 
 There are a number of custom firmwares available for various EasyThreed printers, but none are at the point where they can be merged into upstream Marlin, making firmware upgrades difficult and effectively locking the version at the level the authors have set.
 
-I hope to solve these problems by
+We hope to solve these problems by
 - Developing a flexible, upstream compliant firmware module to cater for the range of EasyThreed printers
 - Hosting or linking to other custom Easythreed firmwares until they can be integrated
 - Hosting up to date firmware binaries for EasyThreed printers, maintaining out of box features and providing access to new ones as Marlin develops, and making the firmware easy to access
