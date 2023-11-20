@@ -1,18 +1,18 @@
 
 # Feature Matrix
 
-| Feature // Model | K7 | X1 | K9 | Code Reference | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Single Button Interface (Print/Pause/Stop Print/Raise Carriage)  | Y |   |  | printButton(); |
-| Single Button Status LED  | Y |  |  | blinkLED(); |
-| 3 Position Filament Feed switch | Y |   |  | loadButton(); |
-| Home Button | Y |   |  | Uses Marlin button macros |
-| 4 Button Leveling | N |   | Y | Not yet supported |
-| Heated Bed | Optional |  |  | Standard Marlin Functionality |
-| **Mainboard**  |  | |  | |
-| ET4000+ (STM32F1)  | Optional |  | Optional  | "MKS Robin Lite" compatible |
-| ET-4000 V2 (ATmega 1284)  | Optional |  |  | |
-| CF-M12 (Nation N326455 Rel 7)  | Optional |  |  | |
+| Feature // Model | K7 | X1 | K9 |
+| ------------- | ------------- | ------------- | ------------- |
+| Single Button Interface (Print/Pause/Stop Print/Raise Carriage)  | Y |   |  |
+| Single Button Status LED  | Y |  |  | 
+| 3 Position Filament Feed switch | Y |   |  | 
+| Home Button | Y |   |  |
+| 4 Button Leveling | N |   | Y | 
+| Heated Bed | Optional |  |  |
+| **Mainboard**  |  | |  | 
+| ET4000+ (STM32F1)  | Optional |  | Optional  |
+| ET-4000 V2 (ATmega 1284)  | Optional |  |  | 
+| CF-M12 (Nation N326455 Rel 7)  | Optional |  |  | 
 
 # Default Speeds
 The default maximum speeds in our configuration files are the same as provided by the vendor. These are a safe maximum speed that should not let issues like layer shift occur.
