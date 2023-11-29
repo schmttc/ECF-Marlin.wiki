@@ -12,7 +12,7 @@ This table shows the combinations **supported** by this firmware, supported by *
 
 | Mainboard//Model| K7 | X1 | K9 | 
 | ------------- | ------------- | ------------- | ------------- | 
-| ET4000+ (STM32F1) |  Supported <br> https://github.com/EasyThreed-Community-Firmware/Marlin/tree/ecf-k7-et4000plus | Unsupported | Unsupported |
+| ET4000+ (STM32F1) |  Supported <br> https://github.com/EasyThreed-Community-Firmware/Marlin/tree/ecf-k7-et4000plus | Unsupported | In Progress |
 | ET-4000 V2 (ATmega 1284) |  Unsupported | Unsupported | Unsupported |
 | CF-M12 (Nation N326455 Rel 7) |  Unsupported | Unsupported | Unsupported |
 
