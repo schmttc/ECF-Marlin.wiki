@@ -9,6 +9,7 @@
 | Home Button | Y |   |  |
 | 4 Button Leveling | N |   | Y | 
 | Heated Bed | Optional |  |  |
+| Limit Switches | Z |  | None |
 | **Mainboard**  |  | |  | 
 | ET4000+ (STM32F1)  | Optional |  | Optional  |
 | ET-4000 V2 (ATmega 1284)  | Optional |  |  | 
