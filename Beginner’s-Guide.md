@@ -33,6 +33,28 @@ This table shows the combinations **supported** by this firmware, supported by *
 | CF-M12 (Nation N326455 Rel 7) |  Unsupported | Unsupported | Unsupported |
 
 # 4. Download the Firmware
-Identify the correct firmware for your printer
+Identify the correct firmware for your printer using the Model Name and Mainboard Name
+
+Binaries can be downloaded from the [ecf-binaries branch](https://github.com/EasyThreed-Community-Firmware/Marlin/tree/ecf-binaries)
+
 # 5. Install the Firmware
-Installation procedure
+To install the firmware:
+- Download the binary file for your printer and mainboard combination
+- Rename the file to ```mksLite.bin```
+- Copy the file to the micro SD card
+- Rename the file ```mksLite.cur``` on the SD card to ```mksLite.original```.  This preserves a copy of the original firmware that we can revert to if anything goes wrong
+- Insert the microSD card into the printer
+- Power on the printer
+- After around 30 seconds the LED will blink, and then turn solid green. The firmware has now been updated
+- Restart the printer by powering it off and on again
+
+# 6. Recover the old Firmware
+If your printer does not function correctly, then something has gone wrong. Maybe you accidently used the wrong firmware.
+
+To recover your printer:
+- Copy the file ```mksLite.original``` on the SD card to ```mksLite.bin```
+- Insert the microSD card into the printer
+- Power on the printer
+- After around 30 seconds the LED will blink, and then turn solid green. The firmware has now been updated
+- Restart the printer by powering it off and on again
+- Your printer now has its original firmware
