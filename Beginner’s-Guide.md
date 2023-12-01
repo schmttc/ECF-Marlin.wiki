@@ -1,7 +1,15 @@
 
 
 # Identification of the Printer
-Photo identification of printer models
+**K7**
+<br>![image](https://github.com/EasyThreed-Community-Firmware/Marlin/assets/89831403/e076cb08-6652-435e-a67d-a848b336a113)
+<br>**K9**
+<br>![image](https://github.com/EasyThreed-Community-Firmware/Marlin/assets/89831403/10891ed6-8a85-48c6-8eb0-9d8a46a57d93)
+<br>**X1**
+<br>![image](https://github.com/EasyThreed-Community-Firmware/Marlin/assets/89831403/fe5031d3-be61-459d-886f-c231a1d07679)
+
+
+
 # Identification of the Mainboard
 Photo identification of mainboard models.
 
