@@ -1,6 +1,6 @@
 
 
-# Identification of the Printer
+# 1. Identification of the Printer
 * **K7**
 <br>![image](https://github.com/EasyThreed-Community-Firmware/Marlin/assets/89831403/e076cb08-6652-435e-a67d-a848b336a113)<br>
 * **K9**
@@ -9,7 +9,7 @@
 <br>![image](https://github.com/EasyThreed-Community-Firmware/Marlin/assets/89831403/fe5031d3-be61-459d-886f-c231a1d07679)
 
 
-# 1. Identification of the Mainboard
+# 2. Identification of the Mainboard
 To access the mainboard, unscrew the base of the machine.
 
 * **CF-M12**
@@ -22,7 +22,7 @@ To access the mainboard, unscrew the base of the machine.
 <br>![image](https://github.com/EasyThreed-Community-Firmware/Marlin/assets/89831403/e246660f-9953-400e-99aa-46e56081de13)<br>
 
 
-# Support Matrix
+# 3. Support Matrix
 EasyThreed releases various models of 3D printer, where the Model defines the physical features and interfaces/button layout, and one of a number of mainboards is used, seemingly at random.
 This table shows the combinations **supported** by this firmware, supported by **other** firmware, and currently **unsupported**
 
@@ -32,7 +32,7 @@ This table shows the combinations **supported** by this firmware, supported by *
 | ET-4000 V2 (ATmega 1284) |  Unsupported | Unsupported | Unsupported |
 | CF-M12 (Nation N326455 Rel 7) |  Unsupported | Unsupported | Unsupported |
 
-# Download the Firmware
+# 4. Download the Firmware
 Identify the correct firmware for your printer
-# Install the Firmware
+# 5. Install the Firmware
 Installation procedure
