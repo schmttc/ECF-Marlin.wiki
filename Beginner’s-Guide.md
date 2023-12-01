@@ -24,12 +24,12 @@ To access the mainboard, unscrew the base of the machine.
 
 # 3. Support Matrix
 EasyThreed releases various models of 3D printer, where the Model defines the physical features and interfaces/button layout, and one of a number of mainboards is used, seemingly at random.
-This table shows the combinations **supported** by this firmware, supported by **other** firmware, and currently **unsupported**
+This table shows the combinations **supported** by this firmware, supported by **other** firmware, and currently **unsupported**. Links are to the relevant repository
 
 | Mainboard//Model| K7 | X1 | K9 | 
 | ------------- | ------------- | ------------- | ------------- | 
-| ET4000+ (STM32F1) |  Supported <br> https://github.com/EasyThreed-Community-Firmware/Marlin/tree/ecf-k7-et4000plus | Unsupported | In Progress |
-| ET-4000 V2 (ATmega 1284) |  Unsupported | Unsupported | Unsupported |
+| ET4000+ (STM32F1) |  [Supported](https://github.com/EasyThreed-Community-Firmware/Marlin/tree/ecf-k7-et4000plus) | Unsupported | [In Progress](https://github.com/schmttc/EasyThreeD-K7-STM32/pull/11) |
+| ET-4000 V2 (ATmega 1284) | [Other - modified hardware](https://github.com/tux-friend/Easythreed-K7-ET-4000-V2) | [Other - modified hardware](https://github.com/sandor-ino/MARLIN-LABISTS-X1-SANDOR-MOD)| Unsupported |
 | CF-M12 (Nation N326455 Rel 7) |  Unsupported | Unsupported | Unsupported |
 
 # 4. Download the Firmware
