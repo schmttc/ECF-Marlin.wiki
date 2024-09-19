@@ -28,7 +28,7 @@ This table shows the combinations **supported** by this firmware, supported by *
 
 | Mainboard//Model| K7 | X1 | K9 | 
 | ------------- | ------------- | ------------- | ------------- | 
-| ET4000+ (STM32F1) |  [Supported](https://github.com/EasyThreed-Community-Firmware/Marlin/tree/ecf-k7-et4000plus) | Unsupported | [In Progress](https://github.com/schmttc/EasyThreeD-K7-STM32/pull/11) |
+| ET4000+ (STM32F1) |  [Supported](https://github.com/schmttc/EasyThreeD-K7-STM32) | Unsupported | [Supported](https://github.com/schmttc/EasyThreeD-K7-STM32) |
 | ET-4000 V2 (ATmega 1284) | [Other - modified hardware](https://github.com/tux-friend/Easythreed-K7-ET-4000-V2) | [Other - modified hardware](https://github.com/sandor-ino/MARLIN-LABISTS-X1-SANDOR-MOD)| Unsupported |
 | CF-M12 (Nation N326455 Rel 7) |  Unsupported | Unsupported | Unsupported |
 
