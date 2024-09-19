@@ -7,7 +7,7 @@
 | Single Button Status LED  | Y |  |  | 
 | 3 Position Filament Feed switch | Y |   |  | 
 | Home Button | Y |   |  |
-| 4 Button Leveling | N |   | Y | 
+| 4 Button Leveling | Optional  |   | Y | 
 | Heated Bed | Optional |  |  |
 | Axis Limit Switches | Z |  | None |
 | **Mainboard**  |  | |  | 
